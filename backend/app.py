@@ -1,3 +1,6 @@
+import aikido_zen
+aikido_zen.protect()
+
 import datetime
 import logging
 import requests
